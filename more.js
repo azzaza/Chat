@@ -51,21 +51,12 @@ cub_img.addEventListener('click',e=>{
             document.querySelector('.im_act').classList.remove('im_act')
         }
         e.target.classList.add('im_act')
-        im_act=document.querySelector('.im_act').src
-        
-        if(document.querySelector('.im_act').src=='file:///C:/Users/%D0%97%D0%B0%D1%85%D0%B0%D1%80/Desktop/Git/Chat/img/chat/1.png'){
-            localStorage.setItem('cur_name','Jeshua Stout')
-        }
-        if(document.querySelector('.im_act').src=='file:///C:/Users/%D0%97%D0%B0%D1%85%D0%B0%D1%80/Desktop/Git/Chat/img/chat/2.png'){
-            localStorage.setItem('cur_name','Harold Adams')
-        }
-        if(document.querySelector('.im_act').src=='file:///C:/Users/%D0%97%D0%B0%D1%85%D0%B0%D1%80/Desktop/Git/Chat/img/chat/3.png'){
-            localStorage.setItem('cur_name','Aada Laine')
-        }
-        localStorage.setItem('curimg',im_act)
-        document.querySelector('.img_cur').src=im_act
-        photo.src=im_act
-
+        const selected = person.find(item => e.target.getAttribute('src') === item.src);
+        if (!selected) return;
+        localStorage.setItem('cur_name', selected.name);
+        localStorage.setItem('curimg', selected.src);
+        document.querySelector('.img_cur').src = selected.src;
+        photo.src = selected.src;
     }
     
 
