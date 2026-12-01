@@ -143,6 +143,7 @@ chat.scrollTop = chat.scrollHeight;
 const sendMessage = () => {
     if (!measege.value.trim()) return;
     push_new_message(measege.value);
+    search.value = '';
     renderMessages();
     measege.value = '';
     send.innerHTML = '';
