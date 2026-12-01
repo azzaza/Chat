@@ -2,6 +2,10 @@
 
 A small chat interface built with HTML, CSS and JavaScript. It is a local demo: there is no server, user authentication or messaging between browsers.
 
+[Open the demo](https://azzaza.github.io/Chat/)
+
+![Chat interface showing the sample conversation](screenshot.png)
+
 ## Run
 
 Open `index.html` in a browser. No installation or build step is required. The Lato font is loaded from Google Fonts when an internet connection is available.
